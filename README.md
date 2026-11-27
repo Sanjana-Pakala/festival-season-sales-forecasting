@@ -2,7 +2,7 @@
 
 Festival-Season Sales Forecasting is a machine learning project developed to analyze historical sales data and predict sales during festival seasons. The project uses data preprocessing, exploratory data analysis, and machine learning algorithms to generate sales predictions and help understand sales patterns.
 
-## ✨ Features
+# ✨ Features
 
 - Historical sales data analysis
 - Data cleaning and preprocessing
@@ -13,7 +13,7 @@ Festival-Season Sales Forecasting is a machine learning project developed to ana
 - Model performance evaluation
 - Interactive sales forecasting dashboard
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
 - **Programming Language:** Python
 - **Libraries:** Pandas, NumPy
@@ -22,7 +22,7 @@ Festival-Season Sales Forecasting is a machine learning project developed to ana
 - **Dashboard:** Streamlit
 - **Development Environment:** VS Code, Jupyter Notebook
 
-## ⚙️ Project Workflow
+# ⚙️ Project Workflow
 
 1. **Data Collection:** Load the historical sales dataset.
 2. **Data Cleaning:** Handle missing values and remove duplicate records.
@@ -33,7 +33,7 @@ Festival-Season Sales Forecasting is a machine learning project developed to ana
 7. **Sales Prediction:** Generate predictions using trained models.
 8. **Dashboard:** Display sales analysis and predictions through an interactive dashboard.
 
-## 📊 Model Performance
+# 📊 Model Performance
 
 | Evaluation Metric | Random Forest | XGBoost |
 |---|---:|---:|
@@ -42,12 +42,11 @@ Festival-Season Sales Forecasting is a machine learning project developed to ana
 | R² Score | 0.9498 | 0.9491 |
 
 Both models achieved an R² score of approximately 0.95 on the reported validation results.
-
-## 🎯 Project Objective
+# 🎯 Project Objective
 
 The main objective of this project is to use machine learning techniques to analyze historical sales data and forecast sales during festival seasons. It helps understand sales trends and supports better sales planning and decision-making.
 
-## 📚 What I Learned
+# 📚 What I Learned
 
 1. Data cleaning and preprocessing using Pandas.
 2. Exploratory Data Analysis and data visualization.
@@ -56,7 +55,7 @@ The main objective of this project is to use machine learning techniques to anal
 5. Developing an interactive dashboard using Streamlit.
 6. Working with real-world datasets and sales predictions.
 
-## 🚀 Future Improvements
+# 🚀 Future Improvements
 
 1. Improve prediction accuracy through model optimization.
 2. Include more historical sales data.
@@ -64,6 +63,6 @@ The main objective of this project is to use machine learning techniques to anal
 4. Enhance dashboard visualizations.
 5. Improve forecasting for different festival periods.
 
-## 👩‍💻 Developed By
+# 👩‍💻 Developed By
 
 Sanjana Pakala
